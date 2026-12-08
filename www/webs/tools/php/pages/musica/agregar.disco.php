@@ -149,7 +149,7 @@
 	<?php } else {?>
 		<div class="capa_lista_canciones_varios">
 			<div class="capa_etiqueta_lista_disco">
-				<div style="display:table-cell; color:#FFFFFF; font-size:1.5em; text-align:center; vertical-align:middle;  ">Artista</div>
+				<div class="celda_etiqueta_lista_disco">Artista</div>
 			</div>
 			<div class="capa_etiqueta_lista_disco">
 				<div class="celda_etiqueta_lista_disco">Titulo</div>
