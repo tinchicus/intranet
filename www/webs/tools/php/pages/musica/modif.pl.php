@@ -33,7 +33,6 @@
 				<td class="td_linea_datos_lista_02">
 					<select id="tipo" name="tipo">
 						<option value="">--</option>
-						<option value="privado" <?= $tipo == "privado" ? "selected" : ""; ?>>Privado</option>
 						<option value="publico" <?= $tipo == "publico" ? "selected" : ""; ?>>Publico</option>
 					</select>
 				</td>
